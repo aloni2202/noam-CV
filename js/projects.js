@@ -18,7 +18,7 @@ const PROJECTS = [
     grade: null, // אפשר לשנות לציון (למשל 95) או להשאיר null כדי להסתיר
     sheet: 'A-01', 
     meta: '', 
-    pdf: 'projects/01-project.pdf' 
+    pdf: '01-project.pdf' 
   },
   { 
     name: 'ספריה', 
@@ -26,7 +26,7 @@ const PROJECTS = [
     grade: null, 
     sheet: 'A-02', 
     meta: '', 
-    pdf: 'projects/02-project.pdf' 
+    pdf: '02-project.pdf' 
   },
   { 
     name: 'we work', 
@@ -34,7 +34,7 @@ const PROJECTS = [
     grade: null, 
     sheet: 'A-03', 
     meta: '', 
-    pdf: 'projects/03-project.pdf' 
+    pdf: '03-project.pdf' 
   },
   { 
     name: 'מעונות סטודנטים', 
@@ -42,7 +42,7 @@ const PROJECTS = [
     grade: null, 
     sheet: 'A-04', 
     meta: '', 
-    pdf: 'projects/04-project.pdf' 
+    pdf: '04-project.pdf' 
   },
   { 
     name: 'ליווי עיצוב פנים עבור משפחת אידן-וייס', 
@@ -50,7 +50,7 @@ const PROJECTS = [
     grade: null, 
     sheet: 'A-05', 
     meta: '', 
-    pdf: 'projects/05-project.pdf' 
+    pdf: '05-project.pdf' 
   }
 ];
 
