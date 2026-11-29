@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>נעם הרפז - תיק עבודות</title>
+  <meta name="description" content="נעם הרפז, אדריכלות ועיצוב פנים. בתים, לופטים וחללים ציבוריים בישראל.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&family=Frank+Ruhl+Libre:wght@500;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#top">
+    <span class="brand__full" id="brandName"></span>
+    <span class="brand__short" id="brandNameShort"></span>
+    <span class="dot">.</span>
+  </a>
+  <nav>
+    <a href="#work" id="navWork"></a>
+    <a href="#studio" id="navStudio"></a>
+    <a href="#contact" id="navContact"></a>
+  </nav>
+  <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+</header>
+
+<main id="top">
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div>
+      <div class="eyebrow"><span class="lbl" id="heroEyebrow"></span></div>
+      <h1 class="display" id="heroHeading"></h1>
+      <p class="lede" id="heroLede"></p>
+    </div>
+
+    <div class="plate regmarks">
+      <img class="hero-main-image" src="images/main-img.png" alt="תיק עבודות - עיקרי הפרויקט" />
+      <div class="plate-foot">
+        <span class="lbl" id="plateCaption"></span>
+        <span class="scalebar"><i></i><span class="lbl" id="plateScalebarLabel"></span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== REGISTER (פרויקטים) ===================== -->
+  <section id="work">
+    <div class="section-head reveal">
+      <h2 id="workHeading"></h2>
+      <span class="lbl" id="workSubtitle"></span>
+    </div>
+
+    <div class="register">
+      <div class="rows" id="rows">
+
+        <!-- פרויקט 01 -->
+        <button class="row" data-i="0">
+          <span class="row__no">01</span>
+          <span>
+            <span class="row__title">פרויקט גמר</span>
+            <span class="row__sub"><!-- כאן ייכנס תיאור הפרויקט הקצר --></span>
+          </span>
+          <span class="row__meta">
+            <span class="row__open"></span>
+          </span>
+          <span class="row__drawing">
+            <img loading="lazy" decoding="async" src="images/01-project.jpg" alt="פרויקט 01">
+          </span>
+        </button>
+
+        <!-- פרויקט 02 -->
+        <button class="row" data-i="1">
+          <span class="row__no">02</span>
+          <span>
+            <span class="row__title">פרויקט שנה ב'</span>
+            <span class="row__sub"><!-- כאן ייכנס תיאור הפרויקט הקצר --></span>
+          </span>
+          <span class="row__meta">
+            <span class="row__open"></span>
+          </span>
+          <span class="row__drawing">
+            <img loading="lazy" decoding="async" src="images/02-project.jpg" alt="פרויקט 02">
+          </span>
+        </button>
+
+        <!-- פרויקט 03 -->
+        <button class="row" data-i="2">
+          <span class="row__no">03</span>
+          <span>
+            <span class="row__title">פרויקט שנה א'</span>
+            <span class="row__sub"><!-- כאן ייכנס תיאור הפרויקט הקצר --></span>
+          </span>
+          <span class="row__meta">
+            <span class="row__open"></span>
+          </span>
+          <span class="row__drawing">
+            <img loading="lazy" decoding="async" src="images/03-project.jpg" alt="פרויקט 03">
+          </span>
+        </button>
+
+      </div>
+
+      <aside class="preview" aria-hidden="true">
+        <div class="preview-frame regmarks">
+          <div id="pvDraw"></div>
+          <dl class="titleblock">
+            <div><dt id="dtProject"></dt><dd id="tbName"></dd></div>
+            <div><dt id="dtType"></dt><dd id="tbType"></dd></div>
+            <div><dt id="dtSheet"></dt><dd id="tbSheet" class="num" style="font-size:13px"></dd></div>
+          </dl>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===================== STUDIO ===================== -->
+  <section class="studio" id="studio">
+    <div class="section-head reveal">
+      <h2 id="studioHeading"></h2>
+      <span class="lbl" id="studioFounded"></span>
+    </div>
+    <div class="studio-grid">
+      <div>
+        <p id="studioP1"></p>
+        <p style="font-size:16px;color:var(--ink-2)" id="studioP2"></p>
+      </div>
+      <ul class="caps">
+        <li><b>01</b><span id="cap0"></span></li>
+        <li><b>02</b><span id="cap1"></span></li>
+        <li><b>03</b><span id="cap2"></span></li>
+        <li><b>04</b><span id="cap3"></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <footer class="footer" id="contact">
+    <span class="lbl" id="contactEyebrow"></span>
+    <h2 class="display" id="contactHeading"></h2>
+    <div class="contact-info">
+      <a class="mail" id="contactEmail" href="#"></a>
+      <a class="mail" id="contactPhone" href="#"></a>
+    </div>
+    <div class="footer-row">
+      <span class="lbl" id="footerLine"></span>
+      <span class="num" id="footerCopyright"></span>
+    </div>
+  </footer>
+</main>
+
+<!-- ===================== PDF VIEWER ===================== -->
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="vTitle">
+  <div class="viewer-bar">
+    <h3 id="vTitle"></h3>
+    <span class="num" id="vMeta"></span>
+    <a class="vbtn" id="vOpen" href="#" target="_blank" rel="noopener"></a>
+    <button class="vbtn vbtn--x" id="vClose"></button>
+  </div>
+  <div class="viewer-stage" id="vStage">
+    <iframe class="viewer-doc" id="vDoc"></iframe>
+    <div class="viewer-note" id="vNote" hidden>
+      <span class="lbl" id="vNoteMsg"></span>
+      <a class="vbtn vbtn--big" id="vNoteOpen" href="#" target="_blank" rel="noopener"></a>
+    </div>
+  </div>
+</div>
+
+<script src="js/content.js"></script>
+<script src="js/projects.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
