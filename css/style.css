@@ -21,9 +21,9 @@
   --r-m: 16px;              /* משטחים גדולים: לוח השרטוט, מסגרת התצוגה */
 
   /* כותרות — פרנק-ריהל, האות העברית הקלאסית של עידן השרטוט */
-  --f-display: 'Frank Ruhl Libre', 'Times New Roman', serif;
+  --f-display: 'Open Sans', 'Arial Hebrew', Arial, sans-serif;
   /* גוף הטקסט והתוויות — אסיסטנט, הומניסטי וחמים יותר */
-  --f-body:    'Assistant', 'Arial Hebrew', sans-serif;
+  --f-body:    'Open Sans', 'Arial Hebrew', Arial, sans-serif;
   /* נתונים לטיניים בלבד: מספרי גיליון, מידות, שנים */
   --f-num:     'JetBrains Mono', ui-monospace, monospace;
 
@@ -106,7 +106,7 @@ section, .footer{ scroll-margin-top:calc(var(--bar) + 16px); }
    ============================================================ */
 .display{
   font-family:var(--f-display);
-  font-weight:900;
+  font-weight:700;
   letter-spacing:0;
   line-height:1.12;
   margin:0;
@@ -165,7 +165,7 @@ section, .footer{ scroll-margin-top:calc(var(--bar) + 16px); }
   box-shadow:0 10px 26px -22px rgba(var(--ink-rgb),.9);
 }
 .brand{
-  font-family:var(--f-display); font-weight:900;
+  font-family:var(--f-display); font-weight:700;
   font-size:clamp(18px, 2.5vw, 26px); line-height:1.2;
   letter-spacing:.03em;
   text-decoration:none; color:var(--ink);
@@ -541,6 +541,9 @@ h1 em::after{
   margin-top:0; padding-inline:var(--gut);
 }
 @media (max-width:820px){ .studio-grid{ grid-template-columns:1fr; } }
+/* "קצת עליי" בלי פסקאות: רשימת היכולות לבדה, ממורכזת בעמוד */
+.studio-grid--single{ grid-template-columns:minmax(0,760px); justify-content:center; }
+.studio-grid--single .caps li{ font-size:17px; }
 .studio p{ font-size:clamp(18px,1.9vw,23px); line-height:1.6; margin:0 0 22px; max-width:40ch; }
 .caps{ list-style:none; margin:0; padding:0; }
 .caps li{
