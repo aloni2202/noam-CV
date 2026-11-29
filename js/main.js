@@ -53,9 +53,11 @@ const svgWrap = d => `<svg class="swap" viewBox="0 0 400 300" fill="none" stroke
    אם קובץ התמונה חסר, נופלים חזרה לשרטוט הווקטורי מ-projects.js
    במקום להציג אייקון של תמונה שבורה.                        */
 const PHOTOS = [
-  'images/01-office-complex.jpg',
-  'images/02-student-housing.jpeg',
-  'images/03-kindergarten-cluster.jpg'
+  'images/01-project.jpg',
+  'images/02-project.jpg',
+  'images/03-project.jpg',
+  'images/04-project.jpg',
+  'images/05-project.jpg'
 ];
 
 const failed = img => img.complete && img.naturalWidth === 0;
